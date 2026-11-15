@@ -15,7 +15,7 @@ mat_filtered <- mat[rownames(mat) %in% gene_list, ]
 mat_scaled <- t(scale(t(mat_filtered)))
 
 # set seed:
-set.seed(67)
+set.seed(0x43)
 
 # Perform K-means clustering:
 km_cluster <- kmeans(mat_scaled, centers = 4, nstart = 50)
