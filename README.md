@@ -1,6 +1,6 @@
 # Clock_Simulated_Microgravity
 
-This is a repository for data and scripts used in the manuscript NAME. 
+This is a repository for scripts used in the manuscript "Simulated Microgravity Disrupts Circadian Regulation in *Arabidopsis thaliana*".
 
 Scripts:
 
